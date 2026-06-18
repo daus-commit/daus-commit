@@ -84,7 +84,7 @@ Modern corporate landing page built with Next.js featuring:
 
 ## 🌐 VR Korban: Islamic Education
 
-Interactive Meta Quest 3 VR application designed to educate users on Islamic Korban rituals through immersive learning experiences.
+Interactive Meta Quest 3 VR application designed to educate users on Islamic Korban rituals through immersive learning experiences. Developed using Unity Engine.
 
 ---
 
