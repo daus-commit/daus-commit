@@ -104,7 +104,8 @@ Currently improving:
 
 * 🌍 Portfolio: https://portfolio-firdaus-umber.vercel.app
 * 💻 GitHub: https://github.com/daus-commit
-
+* 💻 Linkedin: https://www.linkedin.com/in/muhammad-firdaus-hakimi-07a376382/
+  
 ---
 
 # ⚡ Engineering Philosophy
