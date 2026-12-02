@@ -1,6 +1,6 @@
 # Hi, I'm Firdaus Hakimi!
 
-## Fullstack Developer | Backend Architecture | Production Web Systems
+## Junior Programmer | Full-Stack Developer | Backend Architecture | Production Web Systems
 
 I am a Fullstack Developer focused on building scalable web applications, reusable backend systems, and modern responsive interfaces using production-ready development workflows.
 
