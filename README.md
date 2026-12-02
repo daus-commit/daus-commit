@@ -102,7 +102,7 @@ Currently improving:
 
 # 🌐 Portfolio & Contact
 
-* 🌍 Portfolio: https://portfolio-firdaus-umber.vercel.app
+* 🌍 Portfolio: https://portfolio-firdaus-hakimi.vercel.app
 * 💻 GitHub: https://github.com/daus-commit
 * 💻 Linkedin: https://www.linkedin.com/in/muhammad-firdaus-hakimi-07a376382/
   
