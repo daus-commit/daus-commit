@@ -1,25 +1,33 @@
-<img src="./header.svg" width="100%" alt="Firdaus, junior programmer and freelance full-stack developer" />
+# Firdaus
 
-## About
+**Full-stack software engineer working in PHP, Laravel and Yii2.**
 
-<img src="./about.svg" width="100%" alt="Works at InTESH Synergy Sdn Bhd. Based in Shah Alam, Selangor, Malaysia. Open to collaboration and useful open source." />
+I build internal business systems: role-based access, approval steps, audit trails and email notifications. At InTESH Synergy I work on occupational safety and health (OSH) software, and I also take on freelance web projects.
+
+[Portfolio](https://portfolio-firdaus-hakimi.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/firdaus-hakimi-07a376382)
+
+## What I work on
+
+- **Safety management systems (Yii2, MySQL):** safety card reporting with automated email notifications, role and permission management, and PPE request modules.
+- **Multi-tenant car booking platform (Laravel, Filament):** in development, with each vendor managing its own fleet and bookings across four user roles.
+- **Business websites (Next.js, Tailwind CSS):** design, build, SEO setup and deployment for Malaysian companies.
+
+## Open source
+
+| Repository | What it gives you |
+| :-- | :-- |
+| [template-laravel12-with-ai](https://github.com/daus-commit/template-laravel12-with-ai) | Laravel 12 starter with a Filament admin panel, role permissions and an AI proxy that falls back across five models |
+| [template-yii2Advance](https://github.com/daus-commit/template-yii2Advance) | Yii2 Advanced starter with authentication, RBAC, audit trail and Docker setup |
+| [laporan-akhir-template](https://github.com/daus-commit/laporan-akhir-template) | Final report template for Malaysian university students, with an AI writing generator |
+
+## Selected projects
+
+| Project | Description |
+| :-- | :-- |
+| [Barokah Bersatu](https://barokah-bersatu-enterprise.vercel.app) | Company website for a contractor, in Malay and English |
+| [Belvly](https://portfolio-firdaus-hakimi.vercel.app/projects/1) | Online shop for digital templates |
+| [VR Korban](https://portfolio-firdaus-hakimi.vercel.app/projects/2) | VR training simulation for Islamic education |
 
 ## Stack
 
 <img src="./stack.svg" width="100%" alt="PHP, Laravel, Yii2, MySQL, Filament, JavaScript, TypeScript, React, Next.js, Tailwind, GitHub, VS Code, Vercel, Render, Python" />
-
-## Projects
-
-<a href="https://portfolio-firdaus-hakimi.vercel.app/projects/1"><img src="./project-belvly.svg" width="100%" alt="Belvly: Digital template shop for the Malaysian market" /></a>
-<a href="https://portfolio-firdaus-hakimi.vercel.app/projects/2"><img src="./project-vr-korban.svg" width="100%" alt="VR Korban: VR training simulation, my final year project" /></a>
-<a href="https://barokah-bersatu-enterprise.vercel.app"><img src="./project-barokah-bersatu.svg" width="100%" alt="Barokah Bersatu: Website for a contractor, in Malay and English" /></a>
-<a href="https://github.com/daus-commit/template-laravel12-with-ai"><img src="./project-laravel-ai.svg" width="100%" alt="template-laravel12-with-ai: Laravel 12 starter with AI integration" /></a>
-
-## Contributions
-
-<img src="https://streak-stats.demolab.com?user=daus-commit&hide_border=true&border_radius=6&card_width=800&disable_animations=true&background=1B0F33&ring=B794F6&fire=B794F6&currStreakLabel=B794F6&currStreakNum=F3EDFF&sideNums=F3EDFF&sideLabels=BFAEE0&dates=BFAEE0&stroke=2B1B50" width="100%" alt="Total contributions, current streak and longest streak" />
-
-## Contact
-
-<a href="https://portfolio-firdaus-hakimi.vercel.app"><img src="./link-portfolio.svg" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/firdaus-hakimi-07a376382"><img src="./link-linkedin.svg" alt="LinkedIn" /></a>
