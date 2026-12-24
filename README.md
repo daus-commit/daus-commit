@@ -42,7 +42,3 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=daus-commit&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229092740%3Fu%3D782dbc86da7e06bc67f42b812db7b95a3e89d978%26v%3D4" alt="daus-commit social visual" />
 </p>
-
-<a href="https://github.com/daus-commit">GitHub</a> · <a href="https://portfolio-firdaus-hakimi.vercel.app">Website</a>
-
-<p align="center"><sub>Firdaus · <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">student hiring</a> template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
