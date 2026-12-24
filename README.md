@@ -4,13 +4,12 @@
 
 ## About
 
-> Junior Programmer | Freelance Full-Stack Developer
-
-- 📍 Based in **Kajang, Selangor, Malaysia**
-- 🏢 Working at **InTESH Synergy Sdn Bhd**
-- 🌐 [Website](https://portfolio-firdaus-hakimi.vercel.app)
-
-**Open to:** thoughtful collaboration and useful open source
+<p>
+  <img src="https://img.shields.io/badge/Role-Full--Stack_Developer-4C2491?style=for-the-badge&labelColor=1C1036&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iNSIvPjxwYXRoIGQ9Ik0zIDIyYzAtMTAgMTgtMTAgMTggMCIvPjwvc3ZnPg%3D%3D" alt="Role: Full-Stack Developer" /><br />
+  <img src="https://img.shields.io/badge/Based_in-Kajang%2C_Selangor%2C_Malaysia-4C2491?style=for-the-badge&labelColor=1C1036&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMiAyMkMtMiA4IDYgMiAxMiAyczE0IDYgMCAyMHoiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjkiIHI9IjMiLz48L3N2Zz4%3D" alt="Based in Kajang, Selangor, Malaysia" /><br />
+  <img src="https://img.shields.io/badge/Working_at-InTESH_Synergy_Sdn_Bhd-4C2491?style=for-the-badge&labelColor=1C1036&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0yIDhoMjB2MTNIMnpNOCA4VjNoOHY1TTIgMTRoMjAiLz48L3N2Zz4%3D" alt="Working at InTESH Synergy Sdn Bhd" /><br />
+  <img src="https://img.shields.io/badge/Open_to-Collaboration_%26_Open_Source-4C2491?style=for-the-badge&labelColor=1C1036&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik04IDVsLTcgNyA3IDdNMTYgNWw3IDctNyA3Ii8%2BPC9zdmc%2B" alt="Open to collaboration and open source" />
+</p>
 
 ## Proof at a glance
 
@@ -46,12 +45,12 @@
 
 ## Selected work
 
-| Project | About |
-| --- | --- |
-| [**Belvly**](https://portfolio-firdaus-hakimi.vercel.app/projects/1) | Digital template shop for the Malaysian market |
-| [**VR Korban**](https://portfolio-firdaus-hakimi.vercel.app/projects/2) | VR training simulation, final year project |
-| [**Barokah Bersatu**](https://barokah-bersatu-enterprise.vercel.app) | Bilingual BM/EN site for a contractor |
-| [**template-laravel12-with-ai**](https://github.com/daus-commit/template-laravel12-with-ai) | Laravel 12 starter with AI integration |
+<p align="center">
+  <a href="https://portfolio-firdaus-hakimi.vercel.app/projects/1"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:120A24,100:4C2491&height=220&text=Belvly&fontSize=56&fontColor=F1EAFF&fontAlignY=42&desc=Digital%20template%20shop%20for%20the%20Malaysian%20market&descSize=28&descAlignY=70" width="49%" alt="Belvly: digital template shop for the Malaysian market" /></a>
+  <a href="https://portfolio-firdaus-hakimi.vercel.app/projects/2"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:120A24,100:4C2491&height=220&text=VR%20Korban&fontSize=56&fontColor=F1EAFF&fontAlignY=42&desc=VR%20training%20simulation%2C%20final%20year%20project&descSize=28&descAlignY=70" width="49%" alt="VR Korban: VR training simulation, final year project" /></a>
+  <a href="https://barokah-bersatu-enterprise.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:120A24,100:4C2491&height=220&text=Barokah%20Bersatu&fontSize=56&fontColor=F1EAFF&fontAlignY=42&desc=Bilingual%20BM%2FEN%20site%20for%20a%20contractor&descSize=28&descAlignY=70" width="49%" alt="Barokah Bersatu: bilingual BM/EN site for a contractor" /></a>
+  <a href="https://github.com/daus-commit/template-laravel12-with-ai"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:120A24,100:4C2491&height=220&text=template-laravel12-with-ai&fontSize=56&fontColor=F1EAFF&fontAlignY=42&desc=Laravel%2012%20starter%20with%20AI%20integration&descSize=28&descAlignY=70" width="49%" alt="template-laravel12-with-ai: Laravel 12 starter with AI integration" /></a>
+</p>
 
 ## Let’s connect
 
